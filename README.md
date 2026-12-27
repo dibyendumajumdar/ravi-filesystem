@@ -1,13 +1,11 @@
 [![License](http://img.shields.io/badge/Licence-MIT-brightgreen.svg)](LICENSE)
-[![Build Status](https://travis-ci.org/keplerproject/luafilesystem.svg?branch=master)](https://travis-ci.org/keplerproject/luafilesystem)
+[![Build Status](https://github.com/lunarmodules/luafilesystem/actions/workflows/ci.yml/badge.svg)](https://github.com/lunarmodules/luafilesystem/actions)
 [![Build status](https://ci.appveyor.com/api/projects/status/y04s4ms7u16trw8e?svg=true)](https://ci.appveyor.com/project/ignacio/luafilesystem)
-[![Coverage Status](https://coveralls.io/repos/keplerproject/luafilesystem/badge.png)](https://coveralls.io/r/keplerproject/luafilesystem)
+[![Coverage Status](https://coveralls.io/repos/github/lunarmodules/luafilesystem/badge.svg?branch=master)](https://coveralls.io/github/lunarmodules/luafilesystem?branch=master)
 
 # LuaFileSystem - File System Library for Lua
 
-Copyright 2003-2020 Kepler Project
-
-https://keplerproject.github.io/luafilesystem
+https://lunarmodules.github.io/luafilesystem
 
 # Description
 
@@ -25,4 +23,4 @@ luarocks install luafilesystem
 
 # Documentation
 
-Please check the documentation at doc/us/ for more information.
+Please check the at `docs/` for more information, also available at the [project website](https://lunarmodules.github.io/luafilesystem).
